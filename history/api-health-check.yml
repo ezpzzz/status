@@ -1,7 +1,7 @@
 url: https://api.sophosic.ai/api/v2/health/ping
 status: up
 code: 200
-responseTime: 165
-lastUpdated: 2026-12-05T04:02:33.599Z
+responseTime: 158
+lastUpdated: 2026-12-06T03:40:31.681Z
 startTime: 2025-11-02T22:21:36.396Z
 generator: Upptime <https://github.com/upptime/upptime>
